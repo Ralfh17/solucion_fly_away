@@ -1,0 +1,7 @@
+Flight Booking Confirmation
+
+Booking ID: 1
+Customer: Ralfh Sander
+Flight Number: AA984
+Booking Date: 2026-05-15T21:56:50.093697
+Departure Date: 2026-06-01T08:00

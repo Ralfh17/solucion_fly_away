@@ -1,0 +1,15 @@
+package com.example.flyawaytravelsolution.repository;
+
+import com.example.flyawaytravelsolution.model.Booking;
+import com.example.flyawaytravelsolution.model.Flight;
+import com.example.flyawaytravelsolution.model.User;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface BookingRepository extends JpaRepository<Booking, Long> {
+
+    List<Booking> findByCustomer(User customer);
+
+    List<Booking> findByFlight(Flight flight);
+}
